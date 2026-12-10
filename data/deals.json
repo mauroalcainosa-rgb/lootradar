@@ -1,26 +1,7 @@
 {
- "updated": "2026-12-09T21:27:38+00:00",
+ "updated": "2026-12-10T02:09:17+00:00",
  "country": "CL",
  "items": [
-  {
-   "id": "steam-3240220",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Grand Theft Auto V Enhanced",
-   "kind": "PC",
-   "now": 13495,
-   "was": 26990,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-   "url": "https://store.steampowered.com/app/3240220/",
-   "ends": 1797530400,
-   "link": "https://store.steampowered.com/app/3240220/",
-   "hist": [
-    17815,
-    13495
-   ]
-  },
   {
    "id": "steam-5275590",
    "source": "steam",
@@ -37,24 +18,6 @@
    "link": "https://store.steampowered.com/app/5275590/",
    "hist": [
     13199
-   ]
-  },
-  {
-   "id": "steam-108600",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Project Zomboid",
-   "kind": "PC",
-   "now": 8999,
-   "was": 14999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
-   "url": "https://store.steampowered.com/app/108600/",
-   "ends": 1797271200,
-   "link": "https://store.steampowered.com/app/108600/",
-   "hist": [
-    8999
    ]
   },
   {
@@ -76,57 +39,22 @@
    ]
   },
   {
-   "id": "steam-2668510",
+   "id": "steam-3240220",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Red Dead Redemption",
+   "name": "Grand Theft Auto V Enhanced",
    "kind": "PC",
-   "now": 17996,
-   "was": 44990,
+   "now": 13495,
+   "was": 26990,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/11a9a1d29a6ab665ab69c63ef9005b1b7cbd0286/capsule_616x353_spanish.jpg?t=1781132266",
-   "url": "https://store.steampowered.com/app/2668510/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+   "url": "https://store.steampowered.com/app/3240220/",
    "ends": 1797530400,
-   "link": "https://store.steampowered.com/app/2668510/",
+   "link": "https://store.steampowered.com/app/3240220/",
    "hist": [
-    17996
-   ]
-  },
-  {
-   "id": "steam-1030300",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Hollow Knight: Silksong",
-   "kind": "PC",
-   "now": 7875,
-   "was": 10500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg?t=1776125736",
-   "url": "https://store.steampowered.com/app/1030300/",
-   "ends": 1797271200,
-   "link": "https://store.steampowered.com/app/1030300/",
-   "hist": [
-    7875
-   ]
-  },
-  {
-   "id": "steam-3764200",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Resident Evil Requiem",
-   "kind": "PC",
-   "now": 28443,
-   "was": 49900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
-   "url": "https://store.steampowered.com/app/3764200/",
-   "ends": 1797530400,
-   "link": "https://store.steampowered.com/app/3764200/",
-   "hist": [
-    28443
+    17815,
+    13495
    ]
   },
   {
@@ -145,6 +73,42 @@
    "link": "https://store.steampowered.com/app/129576/",
    "hist": [
     3999
+   ]
+  },
+  {
+   "id": "steam-108600",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Project Zomboid",
+   "kind": "PC",
+   "now": 8999,
+   "was": 14999,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
+   "url": "https://store.steampowered.com/app/108600/",
+   "ends": 1797271200,
+   "link": "https://store.steampowered.com/app/108600/",
+   "hist": [
+    8999
+   ]
+  },
+  {
+   "id": "steam-3764200",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Resident Evil Requiem",
+   "kind": "PC",
+   "now": 28443,
+   "was": 49900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
+   "url": "https://store.steampowered.com/app/3764200/",
+   "ends": 1797530400,
+   "link": "https://store.steampowered.com/app/3764200/",
+   "hist": [
+    28443
    ]
   },
   {
@@ -167,21 +131,57 @@
    ]
   },
   {
-   "id": "steam-4139890",
+   "id": "steam-2668510",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "TROLLHEIM: GNOMES",
+   "name": "Red Dead Redemption",
    "kind": "PC",
-   "now": 11999,
-   "was": 14999,
+   "now": 17996,
+   "was": 44990,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/dd9738c78f21eebad32027f09625d0ddd43baeb4/capsule_616x353_alt_assets_2.jpg?t=1796685418",
-   "url": "https://store.steampowered.com/app/4139890/",
-   "ends": 1797876021,
-   "link": "https://store.steampowered.com/app/4139890/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/11a9a1d29a6ab665ab69c63ef9005b1b7cbd0286/capsule_616x353_spanish.jpg?t=1781132266",
+   "url": "https://store.steampowered.com/app/2668510/",
+   "ends": 1797530400,
+   "link": "https://store.steampowered.com/app/2668510/",
    "hist": [
-    11999
+    17996
+   ]
+  },
+  {
+   "id": "steam-275850",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "No Man's Sky",
+   "kind": "PC",
+   "now": 11400,
+   "was": 28500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/974dcc1be690e64e9c9bdd8cf559bd5b8d5ce738/capsule_616x353.jpg?t=1795617043",
+   "url": "https://store.steampowered.com/app/275850/",
+   "ends": 1797444000,
+   "link": "https://store.steampowered.com/app/275850/",
+   "hist": [
+    11400
+   ]
+  },
+  {
+   "id": "steam-1030300",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Hollow Knight: Silksong",
+   "kind": "PC",
+   "now": 7875,
+   "was": 10500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg?t=1776125736",
+   "url": "https://store.steampowered.com/app/1030300/",
+   "ends": 1797271200,
+   "link": "https://store.steampowered.com/app/1030300/",
+   "hist": [
+    7875
    ]
   },
   {
@@ -237,6 +237,23 @@
    ]
   },
   {
+   "id": "steam-381210",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Dead by Daylight",
+   "kind": "PC",
+   "now": 4797,
+   "was": 11994,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg",
+   "url": "https://store.steampowered.com/app/381210/",
+   "link": "https://store.steampowered.com/app/381210/",
+   "hist": [
+    4797
+   ]
+  },
+  {
    "id": "steam-4080220",
    "source": "steam",
    "store": "Steam",
@@ -255,23 +272,6 @@
    ]
   },
   {
-   "id": "steam-381210",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Dead by Daylight",
-   "kind": "PC",
-   "now": 4797,
-   "was": 11994,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg",
-   "url": "https://store.steampowered.com/app/381210/",
-   "link": "https://store.steampowered.com/app/381210/",
-   "hist": [
-    4797
-   ]
-  },
-  {
    "id": "steam-2399830",
    "source": "steam",
    "store": "Steam",
@@ -286,6 +286,23 @@
    "link": "https://store.steampowered.com/app/2399830/",
    "hist": [
     10400
+   ]
+  },
+  {
+   "id": "steam-534380",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Dying Light 2 Stay Human: Reloaded Edition",
+   "kind": "PC",
+   "now": 3999,
+   "was": 39990,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg",
+   "url": "https://store.steampowered.com/app/534380/",
+   "link": "https://store.steampowered.com/app/534380/",
+   "hist": [
+    3999
    ]
   },
   {
@@ -324,6 +341,40 @@
    ]
   },
   {
+   "id": "steam-1304930",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "The Outlast Trials",
+   "kind": "PC",
+   "now": 5700,
+   "was": 19000,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
+   "url": "https://store.steampowered.com/app/1304930/",
+   "link": "https://store.steampowered.com/app/1304930/",
+   "hist": [
+    5700
+   ]
+  },
+  {
+   "id": "steam-1527950",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Wartales",
+   "kind": "PC",
+   "now": 5868,
+   "was": 20960,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg",
+   "url": "https://store.steampowered.com/app/1527950/",
+   "link": "https://store.steampowered.com/app/1527950/",
+   "hist": [
+    5868
+   ]
+  },
+  {
    "id": "steam-1284190",
    "source": "steam",
    "store": "Steam",
@@ -359,40 +410,6 @@
    ]
   },
   {
-   "id": "steam-1304930",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "The Outlast Trials",
-   "kind": "PC",
-   "now": 5700,
-   "was": 19000,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
-   "url": "https://store.steampowered.com/app/1304930/",
-   "link": "https://store.steampowered.com/app/1304930/",
-   "hist": [
-    5700
-   ]
-  },
-  {
-   "id": "steam-1527950",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Wartales",
-   "kind": "PC",
-   "now": 5868,
-   "was": 20960,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg",
-   "url": "https://store.steampowered.com/app/1527950/",
-   "link": "https://store.steampowered.com/app/1527950/",
-   "hist": [
-    5868
-   ]
-  },
-  {
    "id": "steam-367520",
    "source": "steam",
    "store": "Steam",
@@ -407,6 +424,23 @@
    "link": "https://store.steampowered.com/app/367520/",
    "hist": [
     4150
+   ]
+  },
+  {
+   "id": "steam-4452700",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "STAGE TOUR",
+   "kind": "PC",
+   "now": 27179,
+   "was": 30199,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/header.jpg",
+   "url": "https://store.steampowered.com/app/4452700/",
+   "link": "https://store.steampowered.com/app/4452700/",
+   "hist": [
+    27179
    ]
   },
   {
@@ -444,40 +478,6 @@
    ]
   },
   {
-   "id": "steam-1799840",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Queen's Domain",
-   "kind": "PC",
-   "now": 10399,
-   "was": 12999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/header.jpg",
-   "url": "https://store.steampowered.com/app/1799840/",
-   "link": "https://store.steampowered.com/app/1799840/",
-   "hist": [
-    10399
-   ]
-  },
-  {
-   "id": "steam-3058630",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Assetto Corsa EVO",
-   "kind": "PC",
-   "now": 18168,
-   "was": 22710,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058630/header.jpg",
-   "url": "https://store.steampowered.com/app/3058630/",
-   "link": "https://store.steampowered.com/app/3058630/",
-   "hist": [
-    18168
-   ]
-  },
-  {
    "id": "steam-2246340",
    "source": "steam",
    "store": "Steam",
@@ -495,54 +495,20 @@
    ]
   },
   {
-   "id": "steam-1752080",
+   "id": "steam-1799840",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "HUNGER",
+   "name": "Queen's Domain",
    "kind": "PC",
-   "now": 17991,
-   "was": 19990,
+   "now": 10399,
+   "was": 12999,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg",
-   "url": "https://store.steampowered.com/app/1752080/",
-   "link": "https://store.steampowered.com/app/1752080/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/header.jpg",
+   "url": "https://store.steampowered.com/app/1799840/",
+   "link": "https://store.steampowered.com/app/1799840/",
    "hist": [
-    17991
-   ]
-  },
-  {
-   "id": "steam-534380",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Dying Light 2 Stay Human: Reloaded Edition",
-   "kind": "PC",
-   "now": 3999,
-   "was": 39990,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg",
-   "url": "https://store.steampowered.com/app/534380/",
-   "link": "https://store.steampowered.com/app/534380/",
-   "hist": [
-    3999
-   ]
-  },
-  {
-   "id": "steam-4452700",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "STAGE TOUR",
-   "kind": "PC",
-   "now": 27179,
-   "was": 30199,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/header.jpg",
-   "url": "https://store.steampowered.com/app/4452700/",
-   "link": "https://store.steampowered.com/app/4452700/",
-   "hist": [
-    27179
+    10399
    ]
   },
   {
@@ -560,40 +526,6 @@
    "link": "https://store.steampowered.com/app/2870790/",
    "hist": [
     5100
-   ]
-  },
-  {
-   "id": "steam-1217060",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Gunfire Reborn",
-   "kind": "PC",
-   "now": 5444,
-   "was": 9899,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/header.jpg",
-   "url": "https://store.steampowered.com/app/1217060/",
-   "link": "https://store.steampowered.com/app/1217060/",
-   "hist": [
-    5444
-   ]
-  },
-  {
-   "id": "steam-2399420",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Le Mans Ultimate",
-   "kind": "PC",
-   "now": 20900,
-   "was": 38000,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/header.jpg",
-   "url": "https://store.steampowered.com/app/2399420/",
-   "link": "https://store.steampowered.com/app/2399420/",
-   "hist": [
-    20900
    ]
   },
   {
@@ -615,21 +547,55 @@
    ]
   },
   {
-   "id": "steam-2688950",
+   "id": "steam-4078430",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Planet Coaster 2",
+   "name": "STAR WARS: Galactic Racer™",
    "kind": "PC",
-   "now": 7740,
-   "was": 25800,
+   "now": 40180,
+   "was": 57400,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/header.jpg",
-   "url": "https://store.steampowered.com/app/2688950/",
-   "link": "https://store.steampowered.com/app/2688950/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/header.jpg",
+   "url": "https://store.steampowered.com/app/4078430/",
+   "link": "https://store.steampowered.com/app/4078430/",
    "hist": [
-    11725,
-    7740
+    34400,
+    40180
+   ]
+  },
+  {
+   "id": "steam-1752080",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "HUNGER",
+   "kind": "PC",
+   "now": 17991,
+   "was": 19990,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg",
+   "url": "https://store.steampowered.com/app/1752080/",
+   "link": "https://store.steampowered.com/app/1752080/",
+   "hist": [
+    17991
+   ]
+  },
+  {
+   "id": "steam-3008130",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Dying Light: The Beast",
+   "kind": "PC",
+   "now": 17995,
+   "was": 39990,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/header.jpg",
+   "url": "https://store.steampowered.com/app/3008130/",
+   "link": "https://store.steampowered.com/app/3008130/",
+   "hist": [
+    17995
    ]
   },
   {
@@ -650,24 +616,6 @@
    ]
   },
   {
-   "id": "steam-4078430",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "STAR WARS: Galactic Racer™",
-   "kind": "PC",
-   "now": 40180,
-   "was": 57400,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/header.jpg",
-   "url": "https://store.steampowered.com/app/4078430/",
-   "link": "https://store.steampowered.com/app/4078430/",
-   "hist": [
-    34400,
-    40180
-   ]
-  },
-  {
    "id": "steam-221100",
    "source": "steam",
    "store": "Steam",
@@ -682,6 +630,109 @@
    "link": "https://store.steampowered.com/app/221100/",
    "hist": [
     14850
+   ]
+  },
+  {
+   "id": "steam-3058630",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Assetto Corsa EVO",
+   "kind": "PC",
+   "now": 18168,
+   "was": 22710,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058630/header.jpg",
+   "url": "https://store.steampowered.com/app/3058630/",
+   "link": "https://store.steampowered.com/app/3058630/",
+   "hist": [
+    18168
+   ]
+  },
+  {
+   "id": "steam-1217060",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Gunfire Reborn",
+   "kind": "PC",
+   "now": 5444,
+   "was": 9899,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/header.jpg",
+   "url": "https://store.steampowered.com/app/1217060/",
+   "link": "https://store.steampowered.com/app/1217060/",
+   "hist": [
+    5444
+   ]
+  },
+  {
+   "id": "steam-4139890",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "TROLLHEIM: GNOMES",
+   "kind": "PC",
+   "now": 11999,
+   "was": 14999,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/header.jpg",
+   "url": "https://store.steampowered.com/app/4139890/",
+   "link": "https://store.steampowered.com/app/4139890/",
+   "hist": [
+    11999
+   ]
+  },
+  {
+   "id": "steam-3357650",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "PRAGMATA",
+   "kind": "PC",
+   "now": 28248,
+   "was": 42800,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/header.jpg",
+   "url": "https://store.steampowered.com/app/3357650/",
+   "link": "https://store.steampowered.com/app/3357650/",
+   "hist": [
+    28248
+   ]
+  },
+  {
+   "id": "steam-2688950",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Planet Coaster 2",
+   "kind": "PC",
+   "now": 7740,
+   "was": 25800,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/header.jpg",
+   "url": "https://store.steampowered.com/app/2688950/",
+   "link": "https://store.steampowered.com/app/2688950/",
+   "hist": [
+    11725,
+    7740
+   ]
+  },
+  {
+   "id": "steam-1172710",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Dune: Awakening",
+   "kind": "PC",
+   "now": 17500,
+   "was": 35000,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
+   "url": "https://store.steampowered.com/app/1172710/",
+   "link": "https://store.steampowered.com/app/1172710/",
+   "hist": [
+    17500
    ]
   },
   {
@@ -720,54 +771,20 @@
    ]
   },
   {
-   "id": "steam-3357650",
+   "id": "steam-2399420",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "PRAGMATA",
+   "name": "Le Mans Ultimate",
    "kind": "PC",
-   "now": 28248,
-   "was": 42800,
+   "now": 20900,
+   "was": 38000,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/header.jpg",
-   "url": "https://store.steampowered.com/app/3357650/",
-   "link": "https://store.steampowered.com/app/3357650/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/header.jpg",
+   "url": "https://store.steampowered.com/app/2399420/",
+   "link": "https://store.steampowered.com/app/2399420/",
    "hist": [
-    28248
-   ]
-  },
-  {
-   "id": "steam-1172710",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Dune: Awakening",
-   "kind": "PC",
-   "now": 17500,
-   "was": 35000,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
-   "url": "https://store.steampowered.com/app/1172710/",
-   "link": "https://store.steampowered.com/app/1172710/",
-   "hist": [
-    17500
-   ]
-  },
-  {
-   "id": "steam-1229240",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Chained Echoes",
-   "kind": "PC",
-   "now": 1900,
-   "was": 9500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg",
-   "url": "https://store.steampowered.com/app/1229240/",
-   "link": "https://store.steampowered.com/app/1229240/",
-   "hist": [
-    1900
+    20900
    ]
   },
   {
@@ -785,57 +802,6 @@
    "link": "https://store.steampowered.com/app/602960/",
    "hist": [
     8450
-   ]
-  },
-  {
-   "id": "steam-4314170",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Jibbers",
-   "kind": "PC",
-   "now": 13199,
-   "was": 16499,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/header.jpg",
-   "url": "https://store.steampowered.com/app/4314170/",
-   "link": "https://store.steampowered.com/app/4314170/",
-   "hist": [
-    13199
-   ]
-  },
-  {
-   "id": "steam-5152560",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Quadrillion Carrots",
-   "kind": "PC",
-   "now": 3314,
-   "was": 3899,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/header.jpg",
-   "url": "https://store.steampowered.com/app/5152560/",
-   "link": "https://store.steampowered.com/app/5152560/",
-   "hist": [
-    3314
-   ]
-  },
-  {
-   "id": "steam-2262630",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Wish Upon A Llama",
-   "kind": "PC",
-   "now": 11699,
-   "was": 12999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2262630/header.jpg",
-   "url": "https://store.steampowered.com/app/2262630/",
-   "link": "https://store.steampowered.com/app/2262630/",
-   "hist": [
-    11699
    ]
   },
   {
@@ -873,6 +839,40 @@
    ]
   },
   {
+   "id": "steam-5152560",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Quadrillion Carrots",
+   "kind": "PC",
+   "now": 3314,
+   "was": 3899,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/header.jpg",
+   "url": "https://store.steampowered.com/app/5152560/",
+   "link": "https://store.steampowered.com/app/5152560/",
+   "hist": [
+    3314
+   ]
+  },
+  {
+   "id": "steam-1196590",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Resident Evil Village",
+   "kind": "PC",
+   "now": 6900,
+   "was": 27600,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg",
+   "url": "https://store.steampowered.com/app/1196590/",
+   "link": "https://store.steampowered.com/app/1196590/",
+   "hist": [
+    6900
+   ]
+  },
+  {
    "id": "steam-1449690",
    "source": "steam",
    "store": "Steam",
@@ -890,37 +890,40 @@
    ]
   },
   {
-   "id": "steam-3008130",
+   "id": "steam-4314170",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Dying Light: The Beast",
+   "name": "Jibbers",
    "kind": "PC",
-   "now": 17995,
-   "was": 39990,
+   "now": 13199,
+   "was": 16499,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/header.jpg",
-   "url": "https://store.steampowered.com/app/3008130/",
-   "link": "https://store.steampowered.com/app/3008130/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/header.jpg",
+   "url": "https://store.steampowered.com/app/4314170/",
+   "link": "https://store.steampowered.com/app/4314170/",
    "hist": [
-    17995
+    13199
    ]
   },
   {
-   "id": "steam-5427110",
+   "id": "steam-3940610",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Lost Bitcoin",
+   "name": "EA SPORTS™ Madden NFL 27",
    "kind": "PC",
-   "now": 4159,
-   "was": 5199,
+   "now": 44950,
+   "was": 89900,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/header.jpg",
-   "url": "https://store.steampowered.com/app/5427110/",
-   "link": "https://store.steampowered.com/app/5427110/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940610/header.jpg",
+   "url": "https://store.steampowered.com/app/3940610/",
+   "link": "https://store.steampowered.com/app/3940610/",
    "hist": [
-    4159
+    31450,
+    44950,
+    35960,
+    44950
    ]
   },
   {
@@ -958,74 +961,6 @@
    ]
   },
   {
-   "id": "steam-1196590",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Resident Evil Village",
-   "kind": "PC",
-   "now": 6900,
-   "was": 27600,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg",
-   "url": "https://store.steampowered.com/app/1196590/",
-   "link": "https://store.steampowered.com/app/1196590/",
-   "hist": [
-    6900
-   ]
-  },
-  {
-   "id": "steam-292030",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "The Witcher 3: Wild Hunt — Remastered",
-   "kind": "PC",
-   "now": 11160,
-   "was": 27900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
-   "url": "https://store.steampowered.com/app/292030/",
-   "link": "https://store.steampowered.com/app/292030/",
-   "hist": [
-    11160
-   ]
-  },
-  {
-   "id": "steam-2552430",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
-   "kind": "PC",
-   "now": 20759,
-   "was": 34599,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/header.jpg",
-   "url": "https://store.steampowered.com/app/2552430/",
-   "link": "https://store.steampowered.com/app/2552430/",
-   "hist": [
-    20759
-   ]
-  },
-  {
-   "id": "steam-5138990",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Unharvest",
-   "kind": "PC",
-   "now": 3679,
-   "was": 4599,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/header.jpg",
-   "url": "https://store.steampowered.com/app/5138990/",
-   "link": "https://store.steampowered.com/app/5138990/",
-   "hist": [
-    3679
-   ]
-  },
-  {
    "id": "steam-251570",
    "source": "steam",
    "store": "Steam",
@@ -1040,23 +975,6 @@
    "link": "https://store.steampowered.com/app/251570/",
    "hist": [
     11825
-   ]
-  },
-  {
-   "id": "steam-2659460",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Blood of Rome",
-   "kind": "PC",
-   "now": 5849,
-   "was": 6499,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/header.jpg",
-   "url": "https://store.steampowered.com/app/2659460/",
-   "link": "https://store.steampowered.com/app/2659460/",
-   "hist": [
-    5849
    ]
   },
   {
@@ -1077,57 +995,37 @@
    ]
   },
   {
-   "id": "steam-739630",
+   "id": "steam-1229240",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Phasmophobia",
+   "name": "Chained Echoes",
    "kind": "PC",
-   "now": 7350,
-   "was": 10500,
+   "now": 1900,
+   "was": 9500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/header.jpg",
-   "url": "https://store.steampowered.com/app/739630/",
-   "link": "https://store.steampowered.com/app/739630/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg",
+   "url": "https://store.steampowered.com/app/1229240/",
+   "link": "https://store.steampowered.com/app/1229240/",
    "hist": [
-    7350
+    1900
    ]
   },
   {
-   "id": "steam-529340",
+   "id": "steam-2262630",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Victoria 3",
+   "name": "Wish Upon A Llama",
    "kind": "PC",
-   "now": 10560,
-   "was": 35200,
+   "now": 11699,
+   "was": 12999,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg",
-   "url": "https://store.steampowered.com/app/529340/",
-   "link": "https://store.steampowered.com/app/529340/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2262630/header.jpg",
+   "url": "https://store.steampowered.com/app/2262630/",
+   "link": "https://store.steampowered.com/app/2262630/",
    "hist": [
-    10560
-   ]
-  },
-  {
-   "id": "steam-3940610",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "EA SPORTS™ Madden NFL 27",
-   "kind": "PC",
-   "now": 44950,
-   "was": 89900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940610/header.jpg",
-   "url": "https://store.steampowered.com/app/3940610/",
-   "link": "https://store.steampowered.com/app/3940610/",
-   "hist": [
-    31450,
-    44950,
-    35960,
-    44950
+    11699
    ]
   },
   {
@@ -1148,6 +1046,40 @@
    ]
   },
   {
+   "id": "steam-292030",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "The Witcher 3: Wild Hunt — Remastered",
+   "kind": "PC",
+   "now": 11160,
+   "was": 27900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
+   "url": "https://store.steampowered.com/app/292030/",
+   "link": "https://store.steampowered.com/app/292030/",
+   "hist": [
+    11160
+   ]
+  },
+  {
+   "id": "steam-5138990",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Unharvest",
+   "kind": "PC",
+   "now": 3679,
+   "was": 4599,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/header.jpg",
+   "url": "https://store.steampowered.com/app/5138990/",
+   "link": "https://store.steampowered.com/app/5138990/",
+   "hist": [
+    3679
+   ]
+  },
+  {
    "id": "steam-582010",
    "source": "steam",
    "store": "Steam",
@@ -1165,54 +1097,54 @@
    ]
   },
   {
-   "id": "steam-275850",
+   "id": "steam-529340",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "No Man's Sky",
+   "name": "Victoria 3",
    "kind": "PC",
-   "now": 11400,
-   "was": 28500,
+   "now": 10560,
+   "was": 35200,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
-   "url": "https://store.steampowered.com/app/275850/",
-   "link": "https://store.steampowered.com/app/275850/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg",
+   "url": "https://store.steampowered.com/app/529340/",
+   "link": "https://store.steampowered.com/app/529340/",
    "hist": [
-    11400
+    10560
    ]
   },
   {
-   "id": "steam-1167630",
+   "id": "steam-739630",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Teardown",
+   "name": "Phasmophobia",
    "kind": "PC",
-   "now": 9950,
-   "was": 19900,
+   "now": 7350,
+   "was": 10500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
-   "url": "https://store.steampowered.com/app/1167630/",
-   "link": "https://store.steampowered.com/app/1167630/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/header.jpg",
+   "url": "https://store.steampowered.com/app/739630/",
+   "link": "https://store.steampowered.com/app/739630/",
    "hist": [
-    9950
+    7350
    ]
   },
   {
-   "id": "steam-686060",
+   "id": "steam-2552430",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Mewgenics",
+   "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
    "kind": "PC",
-   "now": 10850,
-   "was": 15500,
+   "now": 20759,
+   "was": 34599,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/header.jpg",
-   "url": "https://store.steampowered.com/app/686060/",
-   "link": "https://store.steampowered.com/app/686060/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/header.jpg",
+   "url": "https://store.steampowered.com/app/2552430/",
+   "link": "https://store.steampowered.com/app/2552430/",
    "hist": [
-    10850
+    20759
    ]
   },
   {
@@ -1233,20 +1165,37 @@
    ]
   },
   {
-   "id": "steam-3161310",
+   "id": "steam-2659460",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Hela: of Mice & Magic",
+   "name": "Blood of Rome",
    "kind": "PC",
-   "now": 16574,
-   "was": 19499,
+   "now": 5849,
+   "was": 6499,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/header.jpg",
-   "url": "https://store.steampowered.com/app/3161310/",
-   "link": "https://store.steampowered.com/app/3161310/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/header.jpg",
+   "url": "https://store.steampowered.com/app/2659460/",
+   "link": "https://store.steampowered.com/app/2659460/",
    "hist": [
-    16574
+    5849
+   ]
+  },
+  {
+   "id": "steam-5427110",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Lost Bitcoin",
+   "kind": "PC",
+   "now": 4159,
+   "was": 5199,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/header.jpg",
+   "url": "https://store.steampowered.com/app/5427110/",
+   "link": "https://store.steampowered.com/app/5427110/",
+   "hist": [
+    4159
    ]
   },
   {
@@ -1267,88 +1216,20 @@
    ]
   },
   {
-   "id": "steam-2592160",
+   "id": "steam-686060",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Dispatch",
+   "name": "Mewgenics",
    "kind": "PC",
-   "now": 10800,
-   "was": 13500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg",
-   "url": "https://store.steampowered.com/app/2592160/",
-   "link": "https://store.steampowered.com/app/2592160/",
-   "hist": [
-    10800
-   ]
-  },
-  {
-   "id": "steam-3215050",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Surviving Mars: Relaunched",
-   "kind": "PC",
-   "now": 15250,
-   "was": 30500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3215050/header.jpg",
-   "url": "https://store.steampowered.com/app/3215050/",
-   "link": "https://store.steampowered.com/app/3215050/",
-   "hist": [
-    15250
-   ]
-  },
-  {
-   "id": "steam-2914150",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Yunyun Syndrome!? Rhythm Psychosis",
-   "kind": "PC",
-   "now": 4059,
-   "was": 6999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914150/header.jpg",
-   "url": "https://store.steampowered.com/app/2914150/",
-   "link": "https://store.steampowered.com/app/2914150/",
-   "hist": [
-    4059
-   ]
-  },
-  {
-   "id": "steam-3124540",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Far Far West",
-   "kind": "PC",
-   "now": 7920,
-   "was": 9900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/header.jpg",
-   "url": "https://store.steampowered.com/app/3124540/",
-   "link": "https://store.steampowered.com/app/3124540/",
-   "hist": [
-    7920
-   ]
-  },
-  {
-   "id": "steam-548430",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Deep Rock Galactic",
-   "kind": "PC",
-   "now": 4650,
+   "now": 10850,
    "was": 15500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/header.jpg",
-   "url": "https://store.steampowered.com/app/548430/",
-   "link": "https://store.steampowered.com/app/548430/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/header.jpg",
+   "url": "https://store.steampowered.com/app/686060/",
+   "link": "https://store.steampowered.com/app/686060/",
    "hist": [
-    4650
+    10850
    ]
   },
   {
@@ -1369,6 +1250,57 @@
    ]
   },
   {
+   "id": "steam-2638890",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Onimusha: Way of the Sword",
+   "kind": "PC",
+   "now": 39920,
+   "was": 49900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/header.jpg",
+   "url": "https://store.steampowered.com/app/2638890/",
+   "link": "https://store.steampowered.com/app/2638890/",
+   "hist": [
+    39920
+   ]
+  },
+  {
+   "id": "steam-2592160",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Dispatch",
+   "kind": "PC",
+   "now": 10800,
+   "was": 13500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg",
+   "url": "https://store.steampowered.com/app/2592160/",
+   "link": "https://store.steampowered.com/app/2592160/",
+   "hist": [
+    10800
+   ]
+  },
+  {
+   "id": "steam-1092790",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Inscryption",
+   "kind": "PC",
+   "now": 2250,
+   "was": 9000,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg",
+   "url": "https://store.steampowered.com/app/1092790/",
+   "link": "https://store.steampowered.com/app/1092790/",
+   "hist": [
+    2250
+   ]
+  },
+  {
    "id": "steam-883710",
    "source": "steam",
    "store": "Steam",
@@ -1383,6 +1315,74 @@
    "link": "https://store.steampowered.com/app/883710/",
    "hist": [
     5520
+   ]
+  },
+  {
+   "id": "steam-3124540",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Far Far West",
+   "kind": "PC",
+   "now": 7920,
+   "was": 9900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/header.jpg",
+   "url": "https://store.steampowered.com/app/3124540/",
+   "link": "https://store.steampowered.com/app/3124540/",
+   "hist": [
+    7920
+   ]
+  },
+  {
+   "id": "steam-2914150",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Yunyun Syndrome!? Rhythm Psychosis",
+   "kind": "PC",
+   "now": 4059,
+   "was": 6999,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914150/header.jpg",
+   "url": "https://store.steampowered.com/app/2914150/",
+   "link": "https://store.steampowered.com/app/2914150/",
+   "hist": [
+    4059
+   ]
+  },
+  {
+   "id": "steam-1167630",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Teardown",
+   "kind": "PC",
+   "now": 9950,
+   "was": 19900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
+   "url": "https://store.steampowered.com/app/1167630/",
+   "link": "https://store.steampowered.com/app/1167630/",
+   "hist": [
+    9950
+   ]
+  },
+  {
+   "id": "steam-548430",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Deep Rock Galactic",
+   "kind": "PC",
+   "now": 4650,
+   "was": 15500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/header.jpg",
+   "url": "https://store.steampowered.com/app/548430/",
+   "link": "https://store.steampowered.com/app/548430/",
+   "hist": [
+    4650
    ]
   },
   {
@@ -1403,105 +1403,20 @@
    ]
   },
   {
-   "id": "steam-1190970",
+   "id": "steam-3215050",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "House Flipper 2",
+   "name": "Surviving Mars: Relaunched",
    "kind": "PC",
-   "now": 10146,
-   "was": 28949,
+   "now": 15250,
+   "was": 30500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/header.jpg",
-   "url": "https://store.steampowered.com/app/1190970/",
-   "link": "https://store.steampowered.com/app/1190970/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3215050/header.jpg",
+   "url": "https://store.steampowered.com/app/3215050/",
+   "link": "https://store.steampowered.com/app/3215050/",
    "hist": [
-    10146
-   ]
-  },
-  {
-   "id": "steam-2638890",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Onimusha: Way of the Sword",
-   "kind": "PC",
-   "now": 39920,
-   "was": 49900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/header.jpg",
-   "url": "https://store.steampowered.com/app/2638890/",
-   "link": "https://store.steampowered.com/app/2638890/",
-   "hist": [
-    39920
-   ]
-  },
-  {
-   "id": "steam-2133760",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Tiny Bookshop",
-   "kind": "PC",
-   "now": 6300,
-   "was": 10500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133760/header.jpg",
-   "url": "https://store.steampowered.com/app/2133760/",
-   "link": "https://store.steampowered.com/app/2133760/",
-   "hist": [
-    6300
-   ]
-  },
-  {
-   "id": "steam-2975950",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Solasta II",
-   "kind": "PC",
-   "now": 15999,
-   "was": 19999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/header.jpg",
-   "url": "https://store.steampowered.com/app/2975950/",
-   "link": "https://store.steampowered.com/app/2975950/",
-   "hist": [
-    15999
-   ]
-  },
-  {
-   "id": "steam-5575420",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Put Out The Sun",
-   "kind": "PC",
-   "now": 5099,
-   "was": 5999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/header.jpg",
-   "url": "https://store.steampowered.com/app/5575420/",
-   "link": "https://store.steampowered.com/app/5575420/",
-   "hist": [
-    5099
-   ]
-  },
-  {
-   "id": "steam-2835570",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Buckshot Roulette",
-   "kind": "PC",
-   "now": 950,
-   "was": 1900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg",
-   "url": "https://store.steampowered.com/app/2835570/",
-   "link": "https://store.steampowered.com/app/2835570/",
-   "hist": [
-    950
+    15250
    ]
   },
   {
@@ -1522,38 +1437,157 @@
    ]
   },
   {
-   "id": "steam-1659040",
+   "id": "steam-2835570",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "HITMAN World of Assassination",
+   "name": "Buckshot Roulette",
    "kind": "PC",
-   "now": 1550,
-   "was": 15500,
+   "now": 950,
+   "was": 1900,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/header.jpg",
-   "url": "https://store.steampowered.com/app/1659040/",
-   "link": "https://store.steampowered.com/app/1659040/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg",
+   "url": "https://store.steampowered.com/app/2835570/",
+   "link": "https://store.steampowered.com/app/2835570/",
    "hist": [
-    13400,
-    1550
+    950
    ]
   },
   {
-   "id": "steam-536270",
+   "id": "steam-1190970",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Ancestors: The Humankind Odyssey",
+   "name": "House Flipper 2",
    "kind": "PC",
-   "now": 11450,
-   "was": 22900,
+   "now": 10146,
+   "was": 28949,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/header.jpg",
-   "url": "https://store.steampowered.com/app/536270/",
-   "link": "https://store.steampowered.com/app/536270/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/header.jpg",
+   "url": "https://store.steampowered.com/app/1190970/",
+   "link": "https://store.steampowered.com/app/1190970/",
    "hist": [
-    11450
+    10146
+   ]
+  },
+  {
+   "id": "steam-239140",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Dying Light",
+   "kind": "PC",
+   "now": 1660,
+   "was": 16600,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/header.jpg",
+   "url": "https://store.steampowered.com/app/239140/",
+   "link": "https://store.steampowered.com/app/239140/",
+   "hist": [
+    1660
+   ]
+  },
+  {
+   "id": "steam-3161310",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Hela: of Mice & Magic",
+   "kind": "PC",
+   "now": 16574,
+   "was": 19499,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/header.jpg",
+   "url": "https://store.steampowered.com/app/3161310/",
+   "link": "https://store.steampowered.com/app/3161310/",
+   "hist": [
+    16574
+   ]
+  },
+  {
+   "id": "steam-2133760",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Tiny Bookshop",
+   "kind": "PC",
+   "now": 6300,
+   "was": 10500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133760/header.jpg",
+   "url": "https://store.steampowered.com/app/2133760/",
+   "link": "https://store.steampowered.com/app/2133760/",
+   "hist": [
+    6300
+   ]
+  },
+  {
+   "id": "steam-1621690",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Core Keeper",
+   "kind": "PC",
+   "now": 6300,
+   "was": 10500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg",
+   "url": "https://store.steampowered.com/app/1621690/",
+   "link": "https://store.steampowered.com/app/1621690/",
+   "hist": [
+    6300
+   ]
+  },
+  {
+   "id": "steam-5575420",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Put Out The Sun",
+   "kind": "PC",
+   "now": 5099,
+   "was": 5999,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/header.jpg",
+   "url": "https://store.steampowered.com/app/5575420/",
+   "link": "https://store.steampowered.com/app/5575420/",
+   "hist": [
+    5099
+   ]
+  },
+  {
+   "id": "steam-4032350",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "EA SPORTS™ College Football 27",
+   "kind": "PC",
+   "now": 35960,
+   "was": 89900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4032350/header.jpg",
+   "url": "https://store.steampowered.com/app/4032350/",
+   "link": "https://store.steampowered.com/app/4032350/",
+   "hist": [
+    31450,
+    35960
+   ]
+  },
+  {
+   "id": "steam-2975950",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Solasta II",
+   "kind": "PC",
+   "now": 15999,
+   "was": 19999,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/header.jpg",
+   "url": "https://store.steampowered.com/app/2975950/",
+   "link": "https://store.steampowered.com/app/2975950/",
+   "hist": [
+    15999
    ]
   },
   {
@@ -1574,20 +1608,38 @@
    ]
   },
   {
-   "id": "steam-1588550",
+   "id": "steam-536270",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Cairn",
+   "name": "Ancestors: The Humankind Odyssey",
    "kind": "PC",
-   "now": 10230,
+   "now": 11450,
+   "was": 22900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/header.jpg",
+   "url": "https://store.steampowered.com/app/536270/",
+   "link": "https://store.steampowered.com/app/536270/",
+   "hist": [
+    11450
+   ]
+  },
+  {
+   "id": "steam-1659040",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "HITMAN World of Assassination",
+   "kind": "PC",
+   "now": 1550,
    "was": 15500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg",
-   "url": "https://store.steampowered.com/app/1588550/",
-   "link": "https://store.steampowered.com/app/1588550/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/header.jpg",
+   "url": "https://store.steampowered.com/app/1659040/",
+   "link": "https://store.steampowered.com/app/1659040/",
    "hist": [
-    10230
+    13400,
+    1550
    ]
   },
   {
@@ -1625,37 +1677,20 @@
    ]
   },
   {
-   "id": "steam-305620",
+   "id": "steam-1588550",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "The Long Dark",
+   "name": "Cairn",
    "kind": "PC",
-   "now": 2625,
-   "was": 10500,
+   "now": 10230,
+   "was": 15500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/header.jpg",
-   "url": "https://store.steampowered.com/app/305620/",
-   "link": "https://store.steampowered.com/app/305620/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg",
+   "url": "https://store.steampowered.com/app/1588550/",
+   "link": "https://store.steampowered.com/app/1588550/",
    "hist": [
-    2625
-   ]
-  },
-  {
-   "id": "steam-1621690",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Core Keeper",
-   "kind": "PC",
-   "now": 6300,
-   "was": 10500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg",
-   "url": "https://store.steampowered.com/app/1621690/",
-   "link": "https://store.steampowered.com/app/1621690/",
-   "hist": [
-    6300
+    10230
    ]
   },
   {
@@ -1693,139 +1728,37 @@
    ]
   },
   {
-   "id": "steam-2097940",
+   "id": "steam-5208540",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Theatre of War: Rearmed",
+   "name": "How to Hunt",
    "kind": "PC",
-   "now": 6239,
-   "was": 7799,
+   "now": 2554,
+   "was": 3649,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097940/header.jpg",
-   "url": "https://store.steampowered.com/app/2097940/",
-   "link": "https://store.steampowered.com/app/2097940/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208540/header.jpg",
+   "url": "https://store.steampowered.com/app/5208540/",
+   "link": "https://store.steampowered.com/app/5208540/",
    "hist": [
-    6239
+    2554
    ]
   },
   {
-   "id": "steam-952060",
+   "id": "steam-1384160",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Resident Evil 3",
+   "name": "GUILTY GEAR -STRIVE-",
    "kind": "PC",
-   "now": 5520,
-   "was": 27600,
+   "now": 15000,
+   "was": 30000,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/header.jpg",
-   "url": "https://store.steampowered.com/app/952060/",
-   "link": "https://store.steampowered.com/app/952060/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/header.jpg",
+   "url": "https://store.steampowered.com/app/1384160/",
+   "link": "https://store.steampowered.com/app/1384160/",
    "hist": [
-    5520
-   ]
-  },
-  {
-   "id": "steam-1371980",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "No Rest for the Wicked",
-   "kind": "PC",
-   "now": 16800,
-   "was": 24000,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/header.jpg",
-   "url": "https://store.steampowered.com/app/1371980/",
-   "link": "https://store.steampowered.com/app/1371980/",
-   "hist": [
-    16800
-   ]
-  },
-  {
-   "id": "steam-2333000",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Silver Pines",
-   "kind": "PC",
-   "now": 9464,
-   "was": 11830,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333000/header.jpg",
-   "url": "https://store.steampowered.com/app/2333000/",
-   "link": "https://store.steampowered.com/app/2333000/",
-   "hist": [
-    9464
-   ]
-  },
-  {
-   "id": "steam-5484940",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "World League Football",
-   "kind": "PC",
-   "now": 9349,
-   "was": 10999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/header.jpg",
-   "url": "https://store.steampowered.com/app/5484940/",
-   "link": "https://store.steampowered.com/app/5484940/",
-   "hist": [
-    9349
-   ]
-  },
-  {
-   "id": "steam-1635500",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Elements Destiny",
-   "kind": "PC",
-   "now": 14024,
-   "was": 16499,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/header.jpg",
-   "url": "https://store.steampowered.com/app/1635500/",
-   "link": "https://store.steampowered.com/app/1635500/",
-   "hist": [
-    14024
-   ]
-  },
-  {
-   "id": "steam-292000",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "No More Room in Hell 2",
-   "kind": "PC",
-   "now": 9300,
-   "was": 15500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292000/header.jpg",
-   "url": "https://store.steampowered.com/app/292000/",
-   "link": "https://store.steampowered.com/app/292000/",
-   "hist": [
-    9300
-   ]
-  },
-  {
-   "id": "steam-1812450",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Bellwright",
-   "kind": "PC",
-   "now": 10230,
-   "was": 15500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812450/header.jpg",
-   "url": "https://store.steampowered.com/app/1812450/",
-   "link": "https://store.steampowered.com/app/1812450/",
-   "hist": [
-    10230
+    15000
    ]
   },
   {
@@ -1846,23 +1779,6 @@
    ]
   },
   {
-   "id": "steam-588650",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Dead Cells",
-   "kind": "PC",
-   "now": 4999,
-   "was": 9999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
-   "url": "https://store.steampowered.com/app/588650/",
-   "link": "https://store.steampowered.com/app/588650/",
-   "hist": [
-    4999
-   ]
-  },
-  {
    "id": "steam-1943950",
    "source": "steam",
    "store": "Steam",
@@ -1877,6 +1793,108 @@
    "link": "https://store.steampowered.com/app/1943950/",
    "hist": [
     3290
+   ]
+  },
+  {
+   "id": "steam-952060",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Resident Evil 3",
+   "kind": "PC",
+   "now": 5520,
+   "was": 27600,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/header.jpg",
+   "url": "https://store.steampowered.com/app/952060/",
+   "link": "https://store.steampowered.com/app/952060/",
+   "hist": [
+    5520
+   ]
+  },
+  {
+   "id": "steam-292000",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "No More Room in Hell 2",
+   "kind": "PC",
+   "now": 9300,
+   "was": 15500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292000/header.jpg",
+   "url": "https://store.steampowered.com/app/292000/",
+   "link": "https://store.steampowered.com/app/292000/",
+   "hist": [
+    9300
+   ]
+  },
+  {
+   "id": "steam-881020",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Granblue Fantasy: Relink",
+   "kind": "PC",
+   "now": 24700,
+   "was": 38000,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/header.jpg",
+   "url": "https://store.steampowered.com/app/881020/",
+   "link": "https://store.steampowered.com/app/881020/",
+   "hist": [
+    24700
+   ]
+  },
+  {
+   "id": "steam-305620",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "The Long Dark",
+   "kind": "PC",
+   "now": 2625,
+   "was": 10500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/header.jpg",
+   "url": "https://store.steampowered.com/app/305620/",
+   "link": "https://store.steampowered.com/app/305620/",
+   "hist": [
+    2625
+   ]
+  },
+  {
+   "id": "steam-2333000",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Silver Pines",
+   "kind": "PC",
+   "now": 9464,
+   "was": 11830,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333000/header.jpg",
+   "url": "https://store.steampowered.com/app/2333000/",
+   "link": "https://store.steampowered.com/app/2333000/",
+   "hist": [
+    9464
+   ]
+  },
+  {
+   "id": "steam-1371980",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "No Rest for the Wicked",
+   "kind": "PC",
+   "now": 16800,
+   "was": 24000,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/header.jpg",
+   "url": "https://store.steampowered.com/app/1371980/",
+   "link": "https://store.steampowered.com/app/1371980/",
+   "hist": [
+    16800
    ]
   },
   {
@@ -1897,20 +1915,105 @@
    ]
   },
   {
-   "id": "steam-881020",
+   "id": "steam-588650",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Granblue Fantasy: Relink",
+   "name": "Dead Cells",
    "kind": "PC",
-   "now": 24700,
-   "was": 38000,
+   "now": 4999,
+   "was": 9999,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/header.jpg",
-   "url": "https://store.steampowered.com/app/881020/",
-   "link": "https://store.steampowered.com/app/881020/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
+   "url": "https://store.steampowered.com/app/588650/",
+   "link": "https://store.steampowered.com/app/588650/",
    "hist": [
-    24700
+    4999
+   ]
+  },
+  {
+   "id": "steam-1243830",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Overcooked! All You Can Eat",
+   "kind": "PC",
+   "now": 7475,
+   "was": 29900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg",
+   "url": "https://store.steampowered.com/app/1243830/",
+   "link": "https://store.steampowered.com/app/1243830/",
+   "hist": [
+    7475
+   ]
+  },
+  {
+   "id": "steam-3271280",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Shroom and Gloom",
+   "kind": "PC",
+   "now": 7639,
+   "was": 9549,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/header.jpg",
+   "url": "https://store.steampowered.com/app/3271280/",
+   "link": "https://store.steampowered.com/app/3271280/",
+   "hist": [
+    7639
+   ]
+  },
+  {
+   "id": "steam-1812450",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Bellwright",
+   "kind": "PC",
+   "now": 10230,
+   "was": 15500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812450/header.jpg",
+   "url": "https://store.steampowered.com/app/1812450/",
+   "link": "https://store.steampowered.com/app/1812450/",
+   "hist": [
+    10230
+   ]
+  },
+  {
+   "id": "steam-218620",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "PAYDAY 2",
+   "kind": "PC",
+   "now": 2600,
+   "was": 5200,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/header.jpg",
+   "url": "https://store.steampowered.com/app/218620/",
+   "link": "https://store.steampowered.com/app/218620/",
+   "hist": [
+    2600
+   ]
+  },
+  {
+   "id": "steam-5228920",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Brick by Brick: Tidy Up the Small Town!",
+   "kind": "PC",
+   "now": 3347,
+   "was": 5399,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/header.jpg",
+   "url": "https://store.steampowered.com/app/5228920/",
+   "link": "https://store.steampowered.com/app/5228920/",
+   "hist": [
+    3347
    ]
   },
   {
@@ -1932,93 +2035,6 @@
    ]
   },
   {
-   "id": "steam-3271280",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Shroom and Gloom",
-   "kind": "PC",
-   "now": 7639,
-   "was": 9549,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/header.jpg",
-   "url": "https://store.steampowered.com/app/3271280/",
-   "link": "https://store.steampowered.com/app/3271280/",
-   "hist": [
-    7639
-   ]
-  },
-  {
-   "id": "steam-5208540",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "How to Hunt",
-   "kind": "PC",
-   "now": 2554,
-   "was": 3649,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208540/header.jpg",
-   "url": "https://store.steampowered.com/app/5208540/",
-   "link": "https://store.steampowered.com/app/5208540/",
-   "hist": [
-    2554
-   ]
-  },
-  {
-   "id": "steam-5228920",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Brick by Brick: Tidy Up the Small Town!",
-   "kind": "PC",
-   "now": 3347,
-   "was": 5399,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/header.jpg",
-   "url": "https://store.steampowered.com/app/5228920/",
-   "link": "https://store.steampowered.com/app/5228920/",
-   "hist": [
-    3347
-   ]
-  },
-  {
-   "id": "steam-703080",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Planet Zoo",
-   "kind": "PC",
-   "now": 5495,
-   "was": 21981,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg",
-   "url": "https://store.steampowered.com/app/703080/",
-   "link": "https://store.steampowered.com/app/703080/",
-   "hist": [
-    8101,
-    5495
-   ]
-  },
-  {
-   "id": "steam-4032350",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "EA SPORTS™ College Football 27",
-   "kind": "PC",
-   "now": 35960,
-   "was": 89900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4032350/header.jpg",
-   "url": "https://store.steampowered.com/app/4032350/",
-   "link": "https://store.steampowered.com/app/4032350/",
-   "hist": [
-    31450,
-    35960
-   ]
-  },
-  {
    "id": "steam-1657630",
    "source": "steam",
    "store": "Steam",
@@ -2033,194 +2049,6 @@
    "link": "https://store.steampowered.com/app/1657630/",
    "hist": [
     8250
-   ]
-  },
-  {
-   "id": "steam-218620",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "PAYDAY 2",
-   "kind": "PC",
-   "now": 2600,
-   "was": 5200,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/header.jpg",
-   "url": "https://store.steampowered.com/app/218620/",
-   "link": "https://store.steampowered.com/app/218620/",
-   "hist": [
-    2600
-   ]
-  },
-  {
-   "id": "steam-1092790",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Inscryption",
-   "kind": "PC",
-   "now": 2250,
-   "was": 9000,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg",
-   "url": "https://store.steampowered.com/app/1092790/",
-   "link": "https://store.steampowered.com/app/1092790/",
-   "hist": [
-    2250
-   ]
-  },
-  {
-   "id": "steam-391540",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Undertale",
-   "kind": "PC",
-   "now": 1100,
-   "was": 5500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg",
-   "url": "https://store.steampowered.com/app/391540/",
-   "link": "https://store.steampowered.com/app/391540/",
-   "hist": [
-    1100
-   ]
-  },
-  {
-   "id": "steam-1243830",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Overcooked! All You Can Eat",
-   "kind": "PC",
-   "now": 7475,
-   "was": 29900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg",
-   "url": "https://store.steampowered.com/app/1243830/",
-   "link": "https://store.steampowered.com/app/1243830/",
-   "hist": [
-    7475
-   ]
-  },
-  {
-   "id": "steam-5117550",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Fart Together",
-   "kind": "PC",
-   "now": 2804,
-   "was": 3299,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/header.jpg",
-   "url": "https://store.steampowered.com/app/5117550/",
-   "link": "https://store.steampowered.com/app/5117550/",
-   "hist": [
-    2804
-   ]
-  },
-  {
-   "id": "steam-1096530",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Solasta: Crown of the Magister",
-   "kind": "PC",
-   "now": 3875,
-   "was": 15500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096530/header.jpg",
-   "url": "https://store.steampowered.com/app/1096530/",
-   "link": "https://store.steampowered.com/app/1096530/",
-   "hist": [
-    3875
-   ]
-  },
-  {
-   "id": "steam-2114740",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Blasphemous 2",
-   "kind": "PC",
-   "now": 5975,
-   "was": 23900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg",
-   "url": "https://store.steampowered.com/app/2114740/",
-   "link": "https://store.steampowered.com/app/2114740/",
-   "hist": [
-    5975
-   ]
-  },
-  {
-   "id": "steam-1737870",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "REKA",
-   "kind": "PC",
-   "now": 6825,
-   "was": 10500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737870/header.jpg",
-   "url": "https://store.steampowered.com/app/1737870/",
-   "link": "https://store.steampowered.com/app/1737870/",
-   "hist": [
-    6825
-   ]
-  },
-  {
-   "id": "steam-3717070",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "WWE 2K26",
-   "kind": "PC",
-   "now": 23096,
-   "was": 69990,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/header.jpg",
-   "url": "https://store.steampowered.com/app/3717070/",
-   "link": "https://store.steampowered.com/app/3717070/",
-   "hist": [
-    44995,
-    23096
-   ]
-  },
-  {
-   "id": "steam-3419080",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "The Regreening",
-   "kind": "PC",
-   "now": 8999,
-   "was": 9999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419080/header.jpg",
-   "url": "https://store.steampowered.com/app/3419080/",
-   "link": "https://store.steampowered.com/app/3419080/",
-   "hist": [
-    8999
-   ]
-  },
-  {
-   "id": "steam-239140",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Dying Light",
-   "kind": "PC",
-   "now": 1660,
-   "was": 16600,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/header.jpg",
-   "url": "https://store.steampowered.com/app/239140/",
-   "link": "https://store.steampowered.com/app/239140/",
-   "hist": [
-    1660
    ]
   },
   {
@@ -2243,6 +2071,110 @@
    ]
   },
   {
+   "id": "steam-391540",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Undertale",
+   "kind": "PC",
+   "now": 1100,
+   "was": 5500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg",
+   "url": "https://store.steampowered.com/app/391540/",
+   "link": "https://store.steampowered.com/app/391540/",
+   "hist": [
+    1100
+   ]
+  },
+  {
+   "id": "steam-2114740",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Blasphemous 2",
+   "kind": "PC",
+   "now": 5975,
+   "was": 23900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg",
+   "url": "https://store.steampowered.com/app/2114740/",
+   "link": "https://store.steampowered.com/app/2114740/",
+   "hist": [
+    5975
+   ]
+  },
+  {
+   "id": "steam-1989270",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Slay the Princess — The Pristine Cut",
+   "kind": "PC",
+   "now": 4700,
+   "was": 9400,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989270/header.jpg",
+   "url": "https://store.steampowered.com/app/1989270/",
+   "link": "https://store.steampowered.com/app/1989270/",
+   "hist": [
+    4700
+   ]
+  },
+  {
+   "id": "steam-1096530",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Solasta: Crown of the Magister",
+   "kind": "PC",
+   "now": 3875,
+   "was": 15500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096530/header.jpg",
+   "url": "https://store.steampowered.com/app/1096530/",
+   "link": "https://store.steampowered.com/app/1096530/",
+   "hist": [
+    3875
+   ]
+  },
+  {
+   "id": "steam-3717070",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "WWE 2K26",
+   "kind": "PC",
+   "now": 23096,
+   "was": 69990,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/header.jpg",
+   "url": "https://store.steampowered.com/app/3717070/",
+   "link": "https://store.steampowered.com/app/3717070/",
+   "hist": [
+    44995,
+    23096
+   ]
+  },
+  {
+   "id": "steam-703080",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Planet Zoo",
+   "kind": "PC",
+   "now": 5495,
+   "was": 21981,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg",
+   "url": "https://store.steampowered.com/app/703080/",
+   "link": "https://store.steampowered.com/app/703080/",
+   "hist": [
+    8101,
+    5495
+   ]
+  },
+  {
    "id": "steam-2124120",
    "source": "steam",
    "store": "Steam",
@@ -2260,37 +2192,20 @@
    ]
   },
   {
-   "id": "steam-2073250",
+   "id": "steam-1635500",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Rift of the NecroDancer",
+   "name": "Elements Destiny",
    "kind": "PC",
-   "now": 2100,
-   "was": 10500,
+   "now": 14024,
+   "was": 16499,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073250/header.jpg",
-   "url": "https://store.steampowered.com/app/2073250/",
-   "link": "https://store.steampowered.com/app/2073250/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/header.jpg",
+   "url": "https://store.steampowered.com/app/1635500/",
+   "link": "https://store.steampowered.com/app/1635500/",
    "hist": [
-    2100
-   ]
-  },
-  {
-   "id": "steam-320240",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "We Happy Few",
-   "kind": "PC",
-   "now": 8725,
-   "was": 34900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320240/header.jpg",
-   "url": "https://store.steampowered.com/app/320240/",
-   "link": "https://store.steampowered.com/app/320240/",
-   "hist": [
-    8725
+    14024
    ]
   },
   {
@@ -2311,23 +2226,6 @@
    ]
   },
   {
-   "id": "steam-613100",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "House Flipper",
-   "kind": "PC",
-   "now": 1300,
-   "was": 13000,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/header.jpg",
-   "url": "https://store.steampowered.com/app/613100/",
-   "link": "https://store.steampowered.com/app/613100/",
-   "hist": [
-    1300
-   ]
-  },
-  {
    "id": "steam-221040",
    "source": "steam",
    "store": "Steam",
@@ -2345,20 +2243,37 @@
    ]
   },
   {
-   "id": "steam-3788110",
+   "id": "steam-1737870",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "DungeonBox",
+   "name": "REKA",
    "kind": "PC",
-   "now": 14849,
-   "was": 16499,
+   "now": 6825,
+   "was": 10500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/header.jpg",
-   "url": "https://store.steampowered.com/app/3788110/",
-   "link": "https://store.steampowered.com/app/3788110/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737870/header.jpg",
+   "url": "https://store.steampowered.com/app/1737870/",
+   "link": "https://store.steampowered.com/app/1737870/",
    "hist": [
-    14849
+    6825
+   ]
+  },
+  {
+   "id": "steam-5117550",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Fart Together",
+   "kind": "PC",
+   "now": 2804,
+   "was": 3299,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/header.jpg",
+   "url": "https://store.steampowered.com/app/5117550/",
+   "link": "https://store.steampowered.com/app/5117550/",
+   "hist": [
+    2804
    ]
   },
   {
@@ -2379,71 +2294,139 @@
    ]
   },
   {
-   "id": "steam-4108000",
+   "id": "steam-2097940",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Machine Party",
+   "name": "Theatre of War: Rearmed",
    "kind": "PC",
-   "now": 3374,
-   "was": 4499,
+   "now": 6239,
+   "was": 7799,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4108000/header.jpg",
-   "url": "https://store.steampowered.com/app/4108000/",
-   "link": "https://store.steampowered.com/app/4108000/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097940/header.jpg",
+   "url": "https://store.steampowered.com/app/2097940/",
+   "link": "https://store.steampowered.com/app/2097940/",
    "hist": [
-    3374
+    6239
    ]
   },
   {
-   "id": "steam-3041230",
+   "id": "steam-3419080",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Windrose",
+   "name": "The Regreening",
    "kind": "PC",
-   "now": 13950,
-   "was": 15500,
+   "now": 8999,
+   "was": 9999,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041230/header.jpg",
-   "url": "https://store.steampowered.com/app/3041230/",
-   "link": "https://store.steampowered.com/app/3041230/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419080/header.jpg",
+   "url": "https://store.steampowered.com/app/3419080/",
+   "link": "https://store.steampowered.com/app/3419080/",
    "hist": [
-    13950
+    8999
    ]
   },
   {
-   "id": "steam-1268750",
+   "id": "steam-5484940",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Starship Troopers: Extermination",
+   "name": "World League Football",
    "kind": "PC",
-   "now": 5115,
-   "was": 15500,
+   "now": 9349,
+   "was": 10999,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg",
-   "url": "https://store.steampowered.com/app/1268750/",
-   "link": "https://store.steampowered.com/app/1268750/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/header.jpg",
+   "url": "https://store.steampowered.com/app/5484940/",
+   "link": "https://store.steampowered.com/app/5484940/",
    "hist": [
-    5115
+    9349
    ]
   },
   {
-   "id": "steam-4010050",
+   "id": "steam-1934570",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Rule of Iron: Dark Age",
+   "name": "South of Midnight",
    "kind": "PC",
-   "now": 19549,
+   "now": 16099,
    "was": 22999,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/header.jpg",
-   "url": "https://store.steampowered.com/app/4010050/",
-   "link": "https://store.steampowered.com/app/4010050/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/header.jpg",
+   "url": "https://store.steampowered.com/app/1934570/",
+   "link": "https://store.steampowered.com/app/1934570/",
    "hist": [
-    19549
+    16099
+   ]
+  },
+  {
+   "id": "steam-613100",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "House Flipper",
+   "kind": "PC",
+   "now": 1300,
+   "was": 13000,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/header.jpg",
+   "url": "https://store.steampowered.com/app/613100/",
+   "link": "https://store.steampowered.com/app/613100/",
+   "hist": [
+    1300
+   ]
+  },
+  {
+   "id": "steam-2073250",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Rift of the NecroDancer",
+   "kind": "PC",
+   "now": 2100,
+   "was": 10500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073250/header.jpg",
+   "url": "https://store.steampowered.com/app/2073250/",
+   "link": "https://store.steampowered.com/app/2073250/",
+   "hist": [
+    2100
+   ]
+  },
+  {
+   "id": "steam-3788110",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "DungeonBox",
+   "kind": "PC",
+   "now": 14849,
+   "was": 16499,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/header.jpg",
+   "url": "https://store.steampowered.com/app/3788110/",
+   "link": "https://store.steampowered.com/app/3788110/",
+   "hist": [
+    14849
+   ]
+  },
+  {
+   "id": "steam-3404260",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Dead as Disco",
+   "kind": "PC",
+   "now": 10480,
+   "was": 13100,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3404260/header.jpg",
+   "url": "https://store.steampowered.com/app/3404260/",
+   "link": "https://store.steampowered.com/app/3404260/",
+   "hist": [
+    10480
    ]
   },
   {
@@ -2481,40 +2464,6 @@
    ]
   },
   {
-   "id": "steam-1129580",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Medieval Dynasty",
-   "kind": "PC",
-   "now": 9750,
-   "was": 19500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/header.jpg",
-   "url": "https://store.steampowered.com/app/1129580/",
-   "link": "https://store.steampowered.com/app/1129580/",
-   "hist": [
-    9750
-   ]
-  },
-  {
-   "id": "steam-513710",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "SCUM",
-   "kind": "PC",
-   "now": 10400,
-   "was": 26000,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/header.jpg",
-   "url": "https://store.steampowered.com/app/513710/",
-   "link": "https://store.steampowered.com/app/513710/",
-   "hist": [
-    10400
-   ]
-  },
-  {
    "id": "steam-646570",
    "source": "steam",
    "store": "Steam",
@@ -2532,20 +2481,71 @@
    ]
   },
   {
-   "id": "steam-3404260",
+   "id": "steam-4108000",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Dead as Disco",
+   "name": "Machine Party",
    "kind": "PC",
-   "now": 10480,
-   "was": 13100,
+   "now": 3374,
+   "was": 4499,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3404260/header.jpg",
-   "url": "https://store.steampowered.com/app/3404260/",
-   "link": "https://store.steampowered.com/app/3404260/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4108000/header.jpg",
+   "url": "https://store.steampowered.com/app/4108000/",
+   "link": "https://store.steampowered.com/app/4108000/",
    "hist": [
-    10480
+    3374
+   ]
+  },
+  {
+   "id": "steam-1451940",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "NEEDY GIRL OVERDOSE",
+   "kind": "PC",
+   "now": 2346,
+   "was": 6900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451940/header.jpg",
+   "url": "https://store.steampowered.com/app/1451940/",
+   "link": "https://store.steampowered.com/app/1451940/",
+   "hist": [
+    2346
+   ]
+  },
+  {
+   "id": "steam-1268750",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Starship Troopers: Extermination",
+   "kind": "PC",
+   "now": 5115,
+   "was": 15500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg",
+   "url": "https://store.steampowered.com/app/1268750/",
+   "link": "https://store.steampowered.com/app/1268750/",
+   "hist": [
+    5115
+   ]
+  },
+  {
+   "id": "steam-606160",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "ROUTINE",
+   "kind": "PC",
+   "now": 7800,
+   "was": 13000,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/header.jpg",
+   "url": "https://store.steampowered.com/app/606160/",
+   "link": "https://store.steampowered.com/app/606160/",
+   "hist": [
+    7800
    ]
   },
   {
@@ -2566,6 +2566,40 @@
    ]
   },
   {
+   "id": "steam-1629520",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "A Little to the Left",
+   "kind": "PC",
+   "now": 2760,
+   "was": 6900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629520/header.jpg",
+   "url": "https://store.steampowered.com/app/1629520/",
+   "link": "https://store.steampowered.com/app/1629520/",
+   "hist": [
+    2760
+   ]
+  },
+  {
+   "id": "steam-1663850",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "REPLACED",
+   "kind": "PC",
+   "now": 5383,
+   "was": 7690,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/header.jpg",
+   "url": "https://store.steampowered.com/app/1663850/",
+   "link": "https://store.steampowered.com/app/1663850/",
+   "hist": [
+    5383
+   ]
+  },
+  {
    "id": "steam-774361",
    "source": "steam",
    "store": "Steam",
@@ -2583,54 +2617,20 @@
    ]
   },
   {
-   "id": "steam-2524850",
+   "id": "steam-3041230",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Denshattack!",
+   "name": "Windrose",
    "kind": "PC",
-   "now": 8249,
-   "was": 10999,
+   "now": 13950,
+   "was": 15500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/header.jpg",
-   "url": "https://store.steampowered.com/app/2524850/",
-   "link": "https://store.steampowered.com/app/2524850/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041230/header.jpg",
+   "url": "https://store.steampowered.com/app/3041230/",
+   "link": "https://store.steampowered.com/app/3041230/",
    "hist": [
-    8249
-   ]
-  },
-  {
-   "id": "steam-2567870",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Chained Together",
-   "kind": "PC",
-   "now": 2400,
-   "was": 3000,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/header.jpg",
-   "url": "https://store.steampowered.com/app/2567870/",
-   "link": "https://store.steampowered.com/app/2567870/",
-   "hist": [
-    2400
-   ]
-  },
-  {
-   "id": "steam-1144400",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Senren＊Banka",
-   "kind": "PC",
-   "now": 6885,
-   "was": 13500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144400/header.jpg",
-   "url": "https://store.steampowered.com/app/1144400/",
-   "link": "https://store.steampowered.com/app/1144400/",
-   "hist": [
-    6885
+    13950
    ]
   },
   {
@@ -2648,6 +2648,23 @@
    "link": "https://store.steampowered.com/app/433340/",
    "hist": [
     2100
+   ]
+  },
+  {
+   "id": "steam-493520",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "GTFO",
+   "kind": "PC",
+   "now": 3725,
+   "was": 14900,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/header.jpg",
+   "url": "https://store.steampowered.com/app/493520/",
+   "link": "https://store.steampowered.com/app/493520/",
+   "hist": [
+    3725
    ]
   },
   {
@@ -2669,54 +2686,37 @@
    ]
   },
   {
-   "id": "steam-1384160",
+   "id": "steam-1129580",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "GUILTY GEAR -STRIVE-",
+   "name": "Medieval Dynasty",
    "kind": "PC",
-   "now": 15000,
-   "was": 30000,
+   "now": 9750,
+   "was": 19500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/header.jpg",
-   "url": "https://store.steampowered.com/app/1384160/",
-   "link": "https://store.steampowered.com/app/1384160/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/header.jpg",
+   "url": "https://store.steampowered.com/app/1129580/",
+   "link": "https://store.steampowered.com/app/1129580/",
    "hist": [
-    15000
+    9750
    ]
   },
   {
-   "id": "steam-505460",
+   "id": "steam-1144400",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Foxhole",
+   "name": "Senren＊Banka",
    "kind": "PC",
-   "now": 6325,
-   "was": 11500,
+   "now": 6885,
+   "was": 13500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/header.jpg",
-   "url": "https://store.steampowered.com/app/505460/",
-   "link": "https://store.steampowered.com/app/505460/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144400/header.jpg",
+   "url": "https://store.steampowered.com/app/1144400/",
+   "link": "https://store.steampowered.com/app/1144400/",
    "hist": [
-    6325
-   ]
-  },
-  {
-   "id": "steam-493520",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "GTFO",
-   "kind": "PC",
-   "now": 3725,
-   "was": 14900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/header.jpg",
-   "url": "https://store.steampowered.com/app/493520/",
-   "link": "https://store.steampowered.com/app/493520/",
-   "hist": [
-    3725
+    6885
    ]
   },
   {
@@ -2738,20 +2738,20 @@
    ]
   },
   {
-   "id": "steam-2547010",
+   "id": "steam-320240",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Mik",
+   "name": "We Happy Few",
    "kind": "PC",
-   "now": 5849,
-   "was": 6499,
+   "now": 8725,
+   "was": 34900,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/header.jpg",
-   "url": "https://store.steampowered.com/app/2547010/",
-   "link": "https://store.steampowered.com/app/2547010/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320240/header.jpg",
+   "url": "https://store.steampowered.com/app/320240/",
+   "link": "https://store.steampowered.com/app/320240/",
    "hist": [
-    5849
+    8725
    ]
   },
   {
@@ -2772,57 +2772,6 @@
    ]
   },
   {
-   "id": "steam-2716830",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Don't Fret",
-   "kind": "PC",
-   "now": 13199,
-   "was": 26999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/header.jpg",
-   "url": "https://store.steampowered.com/app/2716830/",
-   "link": "https://store.steampowered.com/app/2716830/",
-   "hist": [
-    13199
-   ]
-  },
-  {
-   "id": "steam-2353060",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Invincible VS",
-   "kind": "PC",
-   "now": 13064,
-   "was": 19499,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353060/header.jpg",
-   "url": "https://store.steampowered.com/app/2353060/",
-   "link": "https://store.steampowered.com/app/2353060/",
-   "hist": [
-    13064
-   ]
-  },
-  {
-   "id": "steam-3693650",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Thrifty Business",
-   "kind": "PC",
-   "now": 5992,
-   "was": 7490,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3693650/header.jpg",
-   "url": "https://store.steampowered.com/app/3693650/",
-   "link": "https://store.steampowered.com/app/3693650/",
-   "hist": [
-    5992
-   ]
-  },
-  {
    "id": "steam-3418870",
    "source": "steam",
    "store": "Steam",
@@ -2840,37 +2789,37 @@
    ]
   },
   {
-   "id": "steam-3556750",
+   "id": "steam-2567870",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
+   "name": "Chained Together",
    "kind": "PC",
-   "now": 10270,
-   "was": 15800,
+   "now": 2400,
+   "was": 3000,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556750/header.jpg",
-   "url": "https://store.steampowered.com/app/3556750/",
-   "link": "https://store.steampowered.com/app/3556750/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/header.jpg",
+   "url": "https://store.steampowered.com/app/2567870/",
+   "link": "https://store.steampowered.com/app/2567870/",
    "hist": [
-    10270
+    2400
    ]
   },
   {
-   "id": "steam-304240",
+   "id": "steam-2524850",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Resident Evil",
+   "name": "Denshattack!",
    "kind": "PC",
-   "now": 3575,
-   "was": 14300,
+   "now": 8249,
+   "was": 10999,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/header.jpg",
-   "url": "https://store.steampowered.com/app/304240/",
-   "link": "https://store.steampowered.com/app/304240/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/header.jpg",
+   "url": "https://store.steampowered.com/app/2524850/",
+   "link": "https://store.steampowered.com/app/2524850/",
    "hist": [
-    3575
+    8249
    ]
   },
   {
@@ -2891,6 +2840,108 @@
    ]
   },
   {
+   "id": "steam-513710",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "SCUM",
+   "kind": "PC",
+   "now": 10400,
+   "was": 26000,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/header.jpg",
+   "url": "https://store.steampowered.com/app/513710/",
+   "link": "https://store.steampowered.com/app/513710/",
+   "hist": [
+    10400
+   ]
+  },
+  {
+   "id": "steam-2353060",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Invincible VS",
+   "kind": "PC",
+   "now": 13064,
+   "was": 19499,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353060/header.jpg",
+   "url": "https://store.steampowered.com/app/2353060/",
+   "link": "https://store.steampowered.com/app/2353060/",
+   "hist": [
+    13064
+   ]
+  },
+  {
+   "id": "steam-304240",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Resident Evil",
+   "kind": "PC",
+   "now": 3575,
+   "was": 14300,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/header.jpg",
+   "url": "https://store.steampowered.com/app/304240/",
+   "link": "https://store.steampowered.com/app/304240/",
+   "hist": [
+    3575
+   ]
+  },
+  {
+   "id": "steam-4010050",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Rule of Iron: Dark Age",
+   "kind": "PC",
+   "now": 19549,
+   "was": 22999,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/header.jpg",
+   "url": "https://store.steampowered.com/app/4010050/",
+   "link": "https://store.steampowered.com/app/4010050/",
+   "hist": [
+    19549
+   ]
+  },
+  {
+   "id": "steam-1386780",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "City of Gangsters",
+   "kind": "PC",
+   "now": 2325,
+   "was": 15500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386780/header.jpg",
+   "url": "https://store.steampowered.com/app/1386780/",
+   "link": "https://store.steampowered.com/app/1386780/",
+   "hist": [
+    2325
+   ]
+  },
+  {
+   "id": "steam-780310",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "The Riftbreaker",
+   "kind": "PC",
+   "now": 3875,
+   "was": 15500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780310/header.jpg",
+   "url": "https://store.steampowered.com/app/780310/",
+   "link": "https://store.steampowered.com/app/780310/",
+   "hist": [
+    3875
+   ]
+  },
+  {
    "id": "steam-870780",
    "source": "steam",
    "store": "Steam",
@@ -2908,37 +2959,37 @@
    ]
   },
   {
-   "id": "steam-1677310",
+   "id": "steam-1382070",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "In Stars And Time",
+   "name": "Viewfinder",
    "kind": "PC",
-   "now": 5250,
-   "was": 10500,
+   "now": 3250,
+   "was": 13000,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677310/header.jpg",
-   "url": "https://store.steampowered.com/app/1677310/",
-   "link": "https://store.steampowered.com/app/1677310/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/header.jpg",
+   "url": "https://store.steampowered.com/app/1382070/",
+   "link": "https://store.steampowered.com/app/1382070/",
    "hist": [
-    5250
+    3250
    ]
   },
   {
-   "id": "steam-1663850",
+   "id": "steam-3920610",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "REPLACED",
+   "name": "FATAL FRAME II: Crimson Butterfly REMAKE",
    "kind": "PC",
-   "now": 5383,
-   "was": 7690,
+   "now": 23940,
+   "was": 39900,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/header.jpg",
-   "url": "https://store.steampowered.com/app/1663850/",
-   "link": "https://store.steampowered.com/app/1663850/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920610/header.jpg",
+   "url": "https://store.steampowered.com/app/3920610/",
+   "link": "https://store.steampowered.com/app/3920610/",
    "hist": [
-    5383
+    23940
    ]
   },
   {
@@ -2959,20 +3010,37 @@
    ]
   },
   {
-   "id": "steam-1934570",
+   "id": "steam-2716830",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "South of Midnight",
+   "name": "Don't Fret",
    "kind": "PC",
-   "now": 16099,
-   "was": 22999,
+   "now": 13199,
+   "was": 26999,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/header.jpg",
-   "url": "https://store.steampowered.com/app/1934570/",
-   "link": "https://store.steampowered.com/app/1934570/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/header.jpg",
+   "url": "https://store.steampowered.com/app/2716830/",
+   "link": "https://store.steampowered.com/app/2716830/",
    "hist": [
-    16099
+    13199
+   ]
+  },
+  {
+   "id": "steam-3556750",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
+   "kind": "PC",
+   "now": 10270,
+   "was": 15800,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556750/header.jpg",
+   "url": "https://store.steampowered.com/app/3556750/",
+   "link": "https://store.steampowered.com/app/3556750/",
+   "hist": [
+    10270
    ]
   },
   {
@@ -2990,6 +3058,23 @@
    "link": "https://store.steampowered.com/app/1574820/",
    "hist": [
     3150
+   ]
+  },
+  {
+   "id": "steam-505460",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Foxhole",
+   "kind": "PC",
+   "now": 6325,
+   "was": 11500,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/header.jpg",
+   "url": "https://store.steampowered.com/app/505460/",
+   "link": "https://store.steampowered.com/app/505460/",
+   "hist": [
+    6325
    ]
   },
   {
@@ -3027,139 +3112,20 @@
    ]
   },
   {
-   "id": "steam-3284200",
+   "id": "steam-1677310",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Muri: Wildwoods",
+   "name": "In Stars And Time",
    "kind": "PC",
-   "now": 9094,
-   "was": 10699,
+   "now": 5250,
+   "was": 10500,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/header.jpg",
-   "url": "https://store.steampowered.com/app/3284200/",
-   "link": "https://store.steampowered.com/app/3284200/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677310/header.jpg",
+   "url": "https://store.steampowered.com/app/1677310/",
+   "link": "https://store.steampowered.com/app/1677310/",
    "hist": [
-    9094
-   ]
-  },
-  {
-   "id": "steam-3920610",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "FATAL FRAME II: Crimson Butterfly REMAKE",
-   "kind": "PC",
-   "now": 23940,
-   "was": 39900,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920610/header.jpg",
-   "url": "https://store.steampowered.com/app/3920610/",
-   "link": "https://store.steampowered.com/app/3920610/",
-   "hist": [
-    23940
-   ]
-  },
-  {
-   "id": "steam-3180070",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "No, I'm not a Human",
-   "kind": "PC",
-   "now": 6640,
-   "was": 8300,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/header.jpg",
-   "url": "https://store.steampowered.com/app/3180070/",
-   "link": "https://store.steampowered.com/app/3180070/",
-   "hist": [
-    6640
-   ]
-  },
-  {
-   "id": "steam-3405340",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Megabonk",
-   "kind": "PC",
-   "now": 3162,
-   "was": 5750,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/header.jpg",
-   "url": "https://store.steampowered.com/app/3405340/",
-   "link": "https://store.steampowered.com/app/3405340/",
-   "hist": [
-    3162
-   ]
-  },
-  {
-   "id": "steam-606160",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "ROUTINE",
-   "kind": "PC",
-   "now": 7800,
-   "was": 13000,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606160/header.jpg",
-   "url": "https://store.steampowered.com/app/606160/",
-   "link": "https://store.steampowered.com/app/606160/",
-   "hist": [
-    7800
-   ]
-  },
-  {
-   "id": "steam-4461460",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Fantasy Blacksmith Simulator",
-   "kind": "PC",
-   "now": 5949,
-   "was": 6999,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461460/header.jpg",
-   "url": "https://store.steampowered.com/app/4461460/",
-   "link": "https://store.steampowered.com/app/4461460/",
-   "hist": [
-    5949
-   ]
-  },
-  {
-   "id": "steam-2527500",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "MiSide",
-   "kind": "PC",
-   "now": 6640,
-   "was": 8300,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/header.jpg",
-   "url": "https://store.steampowered.com/app/2527500/",
-   "link": "https://store.steampowered.com/app/2527500/",
-   "hist": [
-    6640
-   ]
-  },
-  {
-   "id": "steam-1989270",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Slay the Princess — The Pristine Cut",
-   "kind": "PC",
-   "now": 4700,
-   "was": 9400,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989270/header.jpg",
-   "url": "https://store.steampowered.com/app/1989270/",
-   "link": "https://store.steampowered.com/app/1989270/",
-   "hist": [
-    4700
+    5250
    ]
   },
   {
@@ -3180,6 +3146,91 @@
    ]
   },
   {
+   "id": "steam-2814990",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Screamer",
+   "kind": "PC",
+   "now": 19999,
+   "was": 49999,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814990/header.jpg",
+   "url": "https://store.steampowered.com/app/2814990/",
+   "link": "https://store.steampowered.com/app/2814990/",
+   "hist": [
+    19999
+   ]
+  },
+  {
+   "id": "steam-3405340",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Megabonk",
+   "kind": "PC",
+   "now": 3162,
+   "was": 5750,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/header.jpg",
+   "url": "https://store.steampowered.com/app/3405340/",
+   "link": "https://store.steampowered.com/app/3405340/",
+   "hist": [
+    3162
+   ]
+  },
+  {
+   "id": "steam-3284200",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Muri: Wildwoods",
+   "kind": "PC",
+   "now": 9094,
+   "was": 10699,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/header.jpg",
+   "url": "https://store.steampowered.com/app/3284200/",
+   "link": "https://store.steampowered.com/app/3284200/",
+   "hist": [
+    9094
+   ]
+  },
+  {
+   "id": "steam-312520",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Rain World",
+   "kind": "PC",
+   "now": 5850,
+   "was": 13000,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/header.jpg",
+   "url": "https://store.steampowered.com/app/312520/",
+   "link": "https://store.steampowered.com/app/312520/",
+   "hist": [
+    5850
+   ]
+  },
+  {
+   "id": "steam-1385380",
+   "source": "steam",
+   "store": "Steam",
+   "cat": "juegos",
+   "name": "Across the Obelisk",
+   "kind": "PC",
+   "now": 4935,
+   "was": 14100,
+   "currency": "CLP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/header.jpg",
+   "url": "https://store.steampowered.com/app/1385380/",
+   "link": "https://store.steampowered.com/app/1385380/",
+   "hist": [
+    4935
+   ]
+  },
+  {
    "id": "steam-12200",
    "source": "steam",
    "store": "Steam",
@@ -3197,139 +3248,89 @@
    ]
   },
   {
-   "id": "steam-3419520",
+   "id": "steam-3693650",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Quarantine Zone: The Last Check",
+   "name": "Thrifty Business",
    "kind": "PC",
-   "now": 6825,
-   "was": 10500,
+   "now": 5992,
+   "was": 7490,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419520/header.jpg",
-   "url": "https://store.steampowered.com/app/3419520/",
-   "link": "https://store.steampowered.com/app/3419520/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3693650/header.jpg",
+   "url": "https://store.steampowered.com/app/3693650/",
+   "link": "https://store.steampowered.com/app/3693650/",
    "hist": [
-    6825
+    5992
    ]
   },
   {
-   "id": "steam-4421010",
+   "id": "steam-2272250",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Bills Must Be Paid",
+   "name": "Forgive Me Father 2",
    "kind": "PC",
-   "now": 3879,
-   "was": 4849,
+   "now": 3749,
+   "was": 14999,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4421010/header.jpg",
-   "url": "https://store.steampowered.com/app/4421010/",
-   "link": "https://store.steampowered.com/app/4421010/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272250/header.jpg",
+   "url": "https://store.steampowered.com/app/2272250/",
+   "link": "https://store.steampowered.com/app/2272250/",
    "hist": [
-    3879
+    3749
    ]
   },
   {
-   "id": "steam-2825530",
+   "id": "steam-686810",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Beholder: Conductor",
+   "name": "Hell Let Loose",
    "kind": "PC",
-   "now": 1950,
-   "was": 7800,
+   "now": 8099,
+   "was": 40499,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825530/header.jpg",
-   "url": "https://store.steampowered.com/app/2825530/",
-   "link": "https://store.steampowered.com/app/2825530/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/header.jpg",
+   "url": "https://store.steampowered.com/app/686810/",
+   "link": "https://store.steampowered.com/app/686810/",
    "hist": [
-    1950
+    7374,
+    8099
    ]
   },
   {
-   "id": "steam-3079210",
+   "id": "steam-2527500",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Hell Let Loose: Vietnam",
+   "name": "MiSide",
    "kind": "PC",
-   "now": 15858,
-   "was": 19823,
+   "now": 6640,
+   "was": 8300,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/header.jpg",
-   "url": "https://store.steampowered.com/app/3079210/",
-   "link": "https://store.steampowered.com/app/3079210/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/header.jpg",
+   "url": "https://store.steampowered.com/app/2527500/",
+   "link": "https://store.steampowered.com/app/2527500/",
    "hist": [
-    15858
+    6640
    ]
   },
   {
-   "id": "steam-1931770",
+   "id": "steam-2547010",
    "source": "steam",
    "store": "Steam",
    "cat": "juegos",
-   "name": "Chants of Sennaar",
+   "name": "Mik",
    "kind": "PC",
-   "now": 6995,
-   "was": 13990,
+   "now": 5849,
+   "was": 6499,
    "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg",
-   "url": "https://store.steampowered.com/app/1931770/",
-   "link": "https://store.steampowered.com/app/1931770/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/header.jpg",
+   "url": "https://store.steampowered.com/app/2547010/",
+   "link": "https://store.steampowered.com/app/2547010/",
    "hist": [
-    6995
-   ]
-  },
-  {
-   "id": "steam-1386780",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "City of Gangsters",
-   "kind": "PC",
-   "now": 2325,
-   "was": 15500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386780/header.jpg",
-   "url": "https://store.steampowered.com/app/1386780/",
-   "link": "https://store.steampowered.com/app/1386780/",
-   "hist": [
-    2325
-   ]
-  },
-  {
-   "id": "steam-1267540",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "WRC 9 FIA World Rally Championship",
-   "kind": "PC",
-   "now": 1350,
-   "was": 13500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/header.jpg",
-   "url": "https://store.steampowered.com/app/1267540/",
-   "link": "https://store.steampowered.com/app/1267540/",
-   "hist": [
-    1350
-   ]
-  },
-  {
-   "id": "steam-2646460",
-   "source": "steam",
-   "store": "Steam",
-   "cat": "juegos",
-   "name": "Soulmask",
-   "kind": "PC",
-   "now": 9300,
-   "was": 15500,
-   "currency": "CLP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/header.jpg",
-   "url": "https://store.steampowered.com/app/2646460/",
-   "link": "https://store.steampowered.com/app/2646460/",
-   "hist": [
-    9300
+    5849
    ]
   },
   {
